@@ -1,11 +1,11 @@
-# minApps
+# 1. minFactory
 
-## Spiele
+`minFactory` ist eine Plattform für Mini Spiele und Apps.
 
-### minRPS
+# 2. Anwendungen
 
-_Mini "Rock, Paper, Scissors" Spiel_
+## 2.1 Spiele
 
-Wiki: [[minRPS]]
+- [[minRPS]]
 
-## Apps
+## 2.2 Apps
