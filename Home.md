@@ -1,18 +1,15 @@
 # Inhaltsverzeichnis
 
-1. [[minFactory]]
-2. Anwendungen
+## 1. Plattform
 
-2.1 Spiele
-
-2.1.1 [[minRPS]]
-
-
+- [[minFactory]]
 
 ## 2. Anwendungen
 
 ### 2.1 Spiele
 
 - [[minRPS]]
+
+### 2.2 Apps
 
 
