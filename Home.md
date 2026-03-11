@@ -1,4 +1,4 @@
-# 1. minFactory
+# 1. Allgemeines
 
 `minFactory` ist eine Plattform für Mini Spiele und Apps.
 
