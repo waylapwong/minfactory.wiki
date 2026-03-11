@@ -1,8 +1,8 @@
 # 1. Allgemeines
 
-`minFactory` ist eine Plattform für Mini Anwendungen.
+`minFactory` ist eine Plattform für Mini-Anwendungen (sog. `minApps`).
 
-# 2. Anwendungen
+# 2. minApps
 
 ## 2.1 Spiele
 
