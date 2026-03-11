@@ -10,4 +10,4 @@ Der User kann alleine gegen den NPC `minBot` spielen.
 
 ## 2.2 Multiplayer
 
-Der User kann gegen andere User spielen
+Der User kann gegen andere User spielen.
