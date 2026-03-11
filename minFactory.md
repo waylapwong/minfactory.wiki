@@ -6,8 +6,8 @@
 
 ## 2.1 Spiele
 
-- [[ minRPS ]]
-- [[ minRPG ]]
+- [[minRPS]]
+- [[minRPG]]
 
 ## 2.2 Apps
 
