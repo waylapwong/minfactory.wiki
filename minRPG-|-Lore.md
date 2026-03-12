@@ -12,7 +12,7 @@ Ein Kontinent besteht aus 3 Länder.
 
 Ein Land besteht aus 3 Regionen.
 
-## 2.3 Regionen
+## 2.3 Region
 
 Eine Region besteht aus 3 Orten.
 
