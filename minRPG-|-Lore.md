@@ -1,6 +1,6 @@
 # 1. Geschichte
 
-# 2. Welt
+# 2. Weltkarte
 
 Die Welt ist untergliedert in Kontinente, Länder, Regionen, Orte.
 
