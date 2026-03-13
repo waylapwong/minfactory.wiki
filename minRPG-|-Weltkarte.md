@@ -24,7 +24,7 @@ Ein Ort ist eine Ortschaft (z.B. ein Dorf)
 
 ### 2.1.1 Länder (Menschen)
 
-**Kingdom of Valoria**
+**Kingdom of Valoria**  
 Das Königreich Valoria ist das Heimatland der Menschen. Fruchtbare Täler, alte Städte und starke Festungen prägen das Reich. Von der Hauptstadt Highcrown aus regiert der König über die drei großen Regionen des Landes. Während das Herzland friedlich und wohlhabend ist, bringen politische Spannungen und Konflikte an den Grenzen neue Herausforderungen für das Reich.
 
 ### 2.1.2 Regionen (Menschen)
