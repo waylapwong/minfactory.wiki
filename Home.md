@@ -1,18 +1,23 @@
-# Inhaltsverzeichnis
-
-## 1. Plattform
+# 1. Plattform
 
 - [[minFactory]]
 
-## 2. Anwendungen
+# 2. Anwendungen
 
-### 2.1 Spiele
+## 2.1 Spiele
 
 - [[minRPS]]
+
+## 2.2 Apps
+
+# 3. Ideen
+
+## 3.1 Spiele
+
 - [[minRPG]]
 - [[minPoker]]
 
-### 2.2 Apps
+## 3.2 Apps
 
 - [[minAdvent]]
 
