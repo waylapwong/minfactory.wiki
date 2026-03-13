@@ -24,20 +24,19 @@ Ein Ort ist eine Ortschaft (z.B. ein Dorf)
 
 ### 2.1.1 Länder (Menschen)
 
-#### Kingdom of Valoria
+**Kingdom of Valoria**
 Das Königreich Valoria ist das Heimatland der Menschen. Fruchtbare Täler, alte Städte und starke Festungen prägen das Reich. Von der Hauptstadt Highcrown aus regiert der König über die drei großen Regionen des Landes. Während das Herzland friedlich und wohlhabend ist, bringen politische Spannungen und Konflikte an den Grenzen neue Herausforderungen für das Reich.
 
 ### 2.1.2 Regionen (Menschen)
 
-#### Hearthvale (Valoria)
+**Hearthvale (Valoria)**
 Eine friedliche und fruchtbare Region im Herzen des Landes. Sanfte Hügel, Bauernhöfe und kleine Dörfer prägen das Bild. Viele Menschen wachsen hier auf und verbringen ihr Leben in ruhiger Landwirtschaft.
 
-#### Crownlands (Valoria)
+**Crownlands (Valoria)**
 Die politische und wirtschaftliche Mitte des Reiches. Hier befindet sich die Hauptstadt sowie zahlreiche Adelssitze, Handelsrouten und Garnisonen. Intrigen, Machtspiele und diplomatische Spannungen prägen diese Region.
 
-#### Ironmarch (Valoria)
+**Ironmarch (Valoria)**
 Die äußeren Grenzlande des Reiches. Raue Landschaften, alte Festungen und militärische Außenposten schützen das Land vor fremden Mächten. Händler, Soldaten und Abenteurer begegnen hier häufig den Völkern der Nachbarländer.
-
 
 ### 2.1.3 Orte (Menschen)
 
