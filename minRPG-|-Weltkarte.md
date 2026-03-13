@@ -68,3 +68,4 @@ Ein raues Grenzdorf auf einem steilen Hügel. Wachtürme und Signalfackeln warne
 **Ironford (Ironmarch)**  
 Eine kleine, stark befestigte Siedlung an einer wichtigen Flussfurt nahe der Grenze. Karawanen und militärische Patrouillen passieren diesen Ort regelmäßig.
 
+2.2 Weltkarte (Zwerge)
