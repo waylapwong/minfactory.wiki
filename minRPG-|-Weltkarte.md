@@ -1,4 +1,4 @@
-# 1. Weltkarte
+# 1. Weltkarte Struktur
 
 Die Welt ist untergliedert in Kontinente, Länder, Regionen, Orte.
 
@@ -18,12 +18,12 @@ Eine Region besteht aus 3 Orten.
 
 Ein Ort ist eine Ortschaft (z.B. ein Dorf)
 
-# 2. Völker
+# 2. Weltkarte
 
-## 2.1 Menschen
+## 2.1 Weltkarte (Menschen)
 
-## 2.2 Zwerge
+### 2.1.1 Länder (Menschen)
 
-## 2.3 Elfen
+### 2.1.2 Regionen (Menschen)
 
-
+### 2.1.3 Orte (Menschen)
