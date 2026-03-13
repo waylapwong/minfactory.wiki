@@ -9,6 +9,8 @@
 ### 2.1 Spiele
 
 - [[minRPS]]
+- [[minRPG]]
+- [[minPoker]]
 
 ### 2.2 Apps
 
