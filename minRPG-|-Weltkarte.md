@@ -29,13 +29,13 @@ Das Königreich Valoria ist das Heimatland der Menschen. Fruchtbare Täler, alte
 
 ### 2.1.2 Regionen (Menschen)
 
-**Hearthvale (Valoria)**
+**Hearthvale (Valoria)**  
 Eine friedliche und fruchtbare Region im Herzen des Landes. Sanfte Hügel, Bauernhöfe und kleine Dörfer prägen das Bild. Viele Menschen wachsen hier auf und verbringen ihr Leben in ruhiger Landwirtschaft.
 
-**Crownlands (Valoria)**
+**Crownlands (Valoria)**  
 Die politische und wirtschaftliche Mitte des Reiches. Hier befindet sich die Hauptstadt sowie zahlreiche Adelssitze, Handelsrouten und Garnisonen. Intrigen, Machtspiele und diplomatische Spannungen prägen diese Region.
 
-**Ironmarch (Valoria)**
+**Ironmarch (Valoria)**  
 Die äußeren Grenzlande des Reiches. Raue Landschaften, alte Festungen und militärische Außenposten schützen das Land vor fremden Mächten. Händler, Soldaten und Abenteurer begegnen hier häufig den Völkern der Nachbarländer.
 
 ### 2.1.3 Orte (Menschen)
