@@ -12,6 +12,11 @@ flowchart LR
     NestJS --> Database
     Angular --> Shared["@minfactory/shared"]
     NestJS --> Shared
+```
+
+# 1. Plattform
+
+[[minFactory]]
 
 # 1. Plattform
 
